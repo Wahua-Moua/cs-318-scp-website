@@ -1,0 +1,716 @@
+body {
+    background-color: #231f20;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+main {
+    flex: 1;
+}
+header div {
+    background-color: #231f20;
+}
+header a {
+    color: #fff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    margin: 1rem;
+}
+nav {
+    background-color: rgb(80, 80, 80);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    font-size: 20px;
+    color: #fff;
+    text-align:center;
+}
+.header {
+    display: flex;
+    background-color: rgb(80,80,80);
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    margin: 0;
+    padding: 0;
+}
+.header h1 {
+    color:#fff;
+    font-size: 70px;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+
+}
+#title img {
+    display: block;
+    max-height: 100px;
+    width: auto;
+}
+footer {
+    background-color: rgb(80,80,80);
+}
+footer img {
+    display: block;
+    max-height: 100px;
+    width: auto;
+    margin: 0 auto;
+    padding: 2px;
+}
+/*THIS IS THE SCROLLING LABEL*/
+.marqueeWrapper {
+    color: red;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: yellow;
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    height: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    z-index: 300;
+    width: 100%;
+    overflow: hidden; 
+    white-space: nowrap; 
+}
+.marqueeWrapper p {
+    margin: 0;
+    padding-left: 100%;
+    animation: scroll-left 25s linear infinite; /*ANIMATION IS RIGHT HERE!*/
+}
+@keyframes scroll-left {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-100%); }
+}
+/*THIS IS THE SCROLLING LABEL*/
+#warning {
+    background-color: rgb(80, 80, 80);
+    margin: auto;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+#warning div {
+    margin: 0;
+    height: 100%;
+}
+#warning img {
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    max-width: 100%;
+    width: auto;
+    margin: 0;
+    height: auto;
+}
+/*THIS IS THE CSS FOR THE HOME PAGE ARTICLES*/
+.article {
+    background-color: rgb(80,80,80);
+    text-align: center;
+    padding: 10px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 3rem;
+    border-radius: 25px;
+}
+.article h2 {
+    background-color: #fff;
+    border-radius: 25px;
+    padding: 10px;
+}
+.article p {
+    background-color: #fff;
+    font-size: 12px;
+    border-radius: 25px;
+    padding: 10px;
+    text-align: left;
+}
+.article-2 {
+    background-color: rgb(80,80,80);
+    text-align: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 3rem;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+.article-2 img {
+    padding: 10px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 25px;
+    box-sizing: border-box;
+}
+.article-2 p {
+    background-color: #fff;
+    font-size: 12px;
+    padding: 10px 12px;
+    margin: 10px 0 0;
+    text-align: left;
+    border-radius: 25px;
+}
+/*THIS IS THE CSS FOR THE HOME PAGE ARTICLES*/
+
+/*THIS IS THE CSS FOR THE ABOUT PAGE*/
+.about {
+    background-color: rgb(80,80,80);
+    text-align: left;
+    padding: 10px;
+    font-size: 15px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 3rem;
+    border-radius: 25px;
+}
+.about h2 {
+    border-radius: 25px;
+    background-color: #fff;
+    text-align: center;
+    padding: 10px;
+}
+.about div {
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 25px;
+}
+.about p {
+  font-size: 12px;
+  line-height: 1.6;
+}
+/*THIS IS THE CSS FOR THE ABOUT PAGE*/
+
+/*THIS IS THE CSS FOR THE ADMIN PORTION IN THE ABOUT PAGE*/
+
+.admin-about h2 {
+    border-radius: 25px;
+    border: 1px solid #ffd665;
+    color: #ffd665;
+    text-align: center;
+    padding: 10px;
+}
+.admin-about {
+    background-color: rgb(80,80,80);
+    text-align: left;
+    padding: 10px;
+    font-size: 15px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 3rem;
+    border-radius: 25px;
+}
+.admin-about div {
+    background-color: rgb(252, 246, 212);
+    font-size: 12px;
+    border-radius: 25px;
+    padding: 10px;
+}
+.admin-about p {
+  font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+/*THIS IS THE CSS FOR THE ADMIN PORTION IN THE ABOUT PAGE*/
+
+/*THIS IS THE CSS FOR THE CAREERS PAGE*/
+.careers-page {
+    position: relative;
+}
+.career-tab {
+    display: contents;
+}
+.career-tab input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.career-name {
+    color: #fff5d9;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    font-size: 24px;
+    letter-spacing: .1em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    cursor: pointer;
+    background-color: rgb(80,80,80);
+    border-radius: 25px;
+    padding: 14px 20px;
+    margin: .5rem 1rem;
+}
+.career-name:hover {
+    background-color: #666;
+}
+.career-tab input:checked + .career-name {
+    background-color: #ffd665;
+    color: #222;
+}
+.career-tab input:focus-visible + .career-name {
+    outline: 2px solid #ffd665;
+    outline-offset: 2px;
+}
+.career-tab input:not(:checked) ~ .careers {
+    display: none;
+}
+.careers {
+    background-color: rgb(80,80,80);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 1rem;
+    border-radius: 25px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.careers img {
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 25px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+.careers div {
+    background-color: #fff;
+    font-size: 12px;
+    border-radius: 25px;
+    padding: 10px 12px;
+    margin: 10px 0 0;
+}
+.careers p {
+    font-size: 12px;
+    text-align: left;
+}
+.careers ul {
+    text-align: left;
+    font-size: 12px;
+}
+.careers li {
+    text-align: left;
+    font-size: 12px;
+}
+/*THIS IS THE CSS FOR THE ENTITIES PAGE*/
+#dropdown {
+    background-color: #ffffffc9;
+    text-align: center;
+    color: rgb(80,80,80);
+    padding: 10px;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    width: auto;
+    margin: 0;
+}
+.dropdown {
+    position: relative;
+}
+.folder > input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+.folder > label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+    cursor: pointer;
+    background-color: #ffffffc9;
+    padding: 12px 20px;
+    font-size: 16px;
+    color: rgb(80, 80, 80);
+}
+.folder > label::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+    transform: rotate(45deg);
+    transition: transform 0.2s ease; /*TRANSITION IS RIGHT HERE!*/
+    flex-shrink: 0;
+}
+.folder > label:hover {
+    background-color: rgb(80, 80, 80);
+    color: #fff5d9;
+}
+.folder > input:focus-visible + label {
+    outline: 2px solid #ffd665;
+    outline-offset: -2px;
+}
+.folder > input:checked + label {
+    color: #ffd665;
+    background-color: rgb(80, 80, 80);
+}
+.folder > input:checked + label::after {
+    border-color: #ffd665;
+    transform: rotate(-135deg);
+}
+.folder > input:not(:checked) ~ .file {
+    display: none;
+}
+.file {
+    background-color: #fff;
+    color: #222;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+    padding: 4px 20px;
+}
+.file img {
+    padding: 10px;
+    height: auto;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    box-sizing: border-box;
+}
+.report-form {
+    margin: auto;
+    padding: 20px;
+    background-color: rgb(80, 80, 80);
+    color: #fff5d9;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+}
+
+.report-form label {
+    display: block;
+    margin-top: 12px;
+}
+
+.report-form input, .report-form select, .report-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 4px;
+    border: none;
+    border-radius: 12px;
+    font-family: inherit;
+}
+
+.report-form button {
+    margin-top: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ffd665;
+    color: #222;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+    cursor: pointer;
+}
+/*THIS IS THE CSS FOR THE ENTITIES PAGE*/
+
+/*THIS IS THE CSS FOR THE THREATS PAGE*/
+.threats-main {
+    display: flex;
+    flex-direction: column;
+}
+.threats-main header {
+    flex-shrink: 0;
+}
+.threats-page {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(3, 1fr);
+
+}
+.threats-page div{
+    margin: 0;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.green {
+    background-color: #7bbf41;
+}
+.yellow {
+    background-color: #ddcc19;
+}
+.red {
+    background-color: #bd3025;
+}
+.threats-page h2{
+    color: #fff;
+    text-align: center;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+}
+.threats-page p{
+    color: #fff;
+    text-align: center;
+    padding: 2rem;
+    font-family:'Courier New', Courier, monospace;
+    font-weight:bolder;
+}
+/*THIS IS THE CSS FOR THE THREATS PAGE*/
+
+/*THIS IS FOR THE DESKTOP CSS*/
+@media screen and (min-width: 1024px) {
+body {
+    background-color: #231f20;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+main {
+    flex: 1;
+}
+header div {
+    background-color: #231f20;
+}
+header a {
+    color: #fff;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    margin: 1rem;
+}
+nav {
+    background-color: rgb(80, 80, 80);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 100%;
+    font-size: 20px;
+    color: #fff;
+    text-align:center;
+}
+.header {
+    display: flex;
+    background-color: rgb(80,80,80);
+    justify-content: center;
+    align-items: center;
+    height: 150px;
+    margin: 0;
+    padding: 0;
+}
+.header h1 {
+    color:#fff;
+    font-size: 70px;
+    font-family: "Squada One", sans-serif;
+    font-style: normal;
+    letter-spacing: .1em;
+
+}
+#title {
+    display: grid;
+    grid-template-columns: max-content 1fr; 
+    align-items: center; 
+    background-color:#231f20;
+}
+#title nav {
+    width: auto;
+    height: auto;
+    justify-content:space-around;
+    padding: 0 max(1rem, calc((100% - 700px) / 2)); /*Makes sure it stops moving at a certain point*/
+    background-color: #231f20;
+    min-height: 100px;
+}
+#title img {
+    display: block;
+    height: 100px; 
+    width: auto;
+    max-width: none; 
+    flex-shrink: 0; 
+}
+footer {
+    background-color: rgb(80,80,80);
+}
+footer img {
+    display: block;
+    max-height: 100px;
+    width: auto;
+    margin: 0 auto;
+    padding: 2px;
+}
+
+/*THIS IS THE SCROLLING LABEL*/
+.marqueeWrapper {
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: yellow;
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    height: 50px;
+    margin-right: auto;
+    margin-left: auto;
+    z-index: 300;
+    width: 100%;
+}
+/*THIS IS THE SCROLLING LABEL*/
+#warning {
+    background-color: #231f20;
+    margin: auto;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+#warning div {
+    margin: 0;
+    height: 100%;
+}
+#warning img {
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    border-left: 2px rgb(80, 80, 80) solid;
+    border-right: 2px rgb(80, 80, 80) solid;    
+}
+/*THIS IS THE CSS FOR THE HOME PAGE ARTICLES*/
+.home-page {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: safe center; 
+    gap: 3rem;
+    padding: 3rem;
+    overflow-x: auto;  
+}
+.article, .article-2 {
+    width: 500px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+.article-2 img {
+    padding: 10px;
+    display: block;
+    box-sizing: border-box;
+    border-radius: 25px;
+    max-width: 100%;
+    max-height: 300px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+}
+/*THIS IS THE CSS FOR THE HOME PAGE ARTICLES*/
+
+/*THIS IS THE CSS FOR THE ABOUT PAGE*/
+.about-page {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    padding: 3rem;
+}
+.about {
+    grid-column: 1;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.about div {
+    flex: 1;
+}
+/*THIS IS THE CSS FOR THE ABOUT PAGE*/
+
+/*THIS IS THE CSS FOR THE ADMIN PORTION IN THE ABOUT PAGE*/
+.admin-about {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+.admin-about div {
+    flex: 1;
+}
+.admin-about p {
+    font-size: 24px;
+}
+/*THIS IS THE CSS FOR THE ADMIN PORTION IN THE ABOUT PAGE*/
+
+/*THIS IS THE CSS FOR THE CAREERS PAGE*/
+.careers-page {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: repeat(5, auto) 1fr;
+    gap: 1rem 3rem;
+    padding: 3rem;
+}
+.career-name {
+    grid-column: 1;
+    align-self: start;
+    margin: 0;
+}
+.careers {
+    grid-column: 2;
+    grid-row: 1 / -1;
+    margin: 0;
+}
+/*THIS IS THE CSS FOR THE CAREERS PAGE*/
+
+/*THIS IS THE CSS FOR THE ENTITIES PAGE*/
+.dropdown {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-rows: auto repeat(6, auto) 1fr;
+    column-gap: 2rem;
+    row-gap: 4px;
+}
+#dropdown {
+    grid-column: 1;
+    grid-row: 1;
+}
+.folder {
+    display: contents;
+}
+.folder > label {
+    grid-column: 1;
+}
+.folder > .file {
+    grid-column: 2;
+    grid-row: 1 / -1;
+}
+.folder > label::after {
+    transform: rotate(-45deg);
+}
+.folder > input:checked + label::after {
+    transform: rotate(-45deg);
+}
+/*THIS IS THE CSS FOR THE ENTITIES PAGE*/
+
+/*THIS IS THE CSS FOR THE THREATS PAGE*/
+
+.threats-page {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 1fr;
+}
+.threats-page p {
+    padding: 1rem;
+}
+.threats-page div {
+    max-width: 450px;
+    margin: 0 auto;
+}
+/*THIS IS THE CSS FOR THE ENTITIES PAGE*/
+
+}
+/*THIS IS FOR THE DESKTOP CSS*/
